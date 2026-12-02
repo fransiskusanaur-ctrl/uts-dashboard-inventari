@@ -1,0 +1,24 @@
+{
+  "name": "frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "5.2.1",
+    "vite": "6.0.7"
+  },
+  "overrides": {
+    "@babel/parser": "7.25.9",
+    "@babel/types": "7.25.9",
+    "@babel/helper-validator-identifier": "7.25.9",
+    "@babel/helper-string-parser": "7.25.9"
+  }
+}
