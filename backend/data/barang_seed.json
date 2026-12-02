@@ -1,0 +1,156 @@
+[
+  {
+    "id": 1,
+    "nama": "Laptop Lenovo ThinkPad X1 Carbon",
+    "kategori": "Elektronik",
+    "jumlah_stok": 15,
+    "lokasi_gudang": "Gudang A - Rak 01"
+  },
+  {
+    "id": 2,
+    "nama": "Monitor Dell UltraSharp 24 Inch",
+    "kategori": "Elektronik",
+    "jumlah_stok": 8,
+    "lokasi_gudang": "Gudang A - Rak 02"
+  },
+  {
+    "id": 3,
+    "nama": "Keyboard Mekanikal Logitech MX",
+    "kategori": "Aksesoris Komputer",
+    "jumlah_stok": 25,
+    "lokasi_gudang": "Gudang A - Rak 03"
+  },
+  {
+    "id": 4,
+    "nama": "Mouse Wireless Logitech M331",
+    "kategori": "Aksesoris Komputer",
+    "jumlah_stok": 0,
+    "lokasi_gudang": "Gudang A - Rak 03"
+  },
+  {
+    "id": 5,
+    "nama": "Router Mikrotik RB750Gr3",
+    "kategori": "Jaringan",
+    "jumlah_stok": 6,
+    "lokasi_gudang": "Gudang B - Rak 01"
+  },
+  {
+    "id": 6,
+    "nama": "Switch Hub TP-Link 16 Port",
+    "kategori": "Jaringan",
+    "jumlah_stok": 12,
+    "lokasi_gudang": "Gudang B - Rak 01"
+  },
+  {
+    "id": 7,
+    "nama": "Kabel LAN Cat6 Belden 305m",
+    "kategori": "Jaringan",
+    "jumlah_stok": 4,
+    "lokasi_gudang": "Gudang B - Rak 02"
+  },
+  {
+    "id": 8,
+    "nama": "Access Point Ubiquiti UniFi U6",
+    "kategori": "Jaringan",
+    "jumlah_stok": 0,
+    "lokasi_gudang": "Gudang B - Rak 02"
+  },
+  {
+    "id": 9,
+    "nama": "Printer Epson EcoTank L3210",
+    "kategori": "Peralatan Kantor",
+    "jumlah_stok": 9,
+    "lokasi_gudang": "Gudang C - Rak 01"
+  },
+  {
+    "id": 10,
+    "nama": "Scanner Dokumen Fujitsu ix1600",
+    "kategori": "Peralatan Kantor",
+    "jumlah_stok": 3,
+    "lokasi_gudang": "Gudang C - Rak 01"
+  },
+  {
+    "id": 11,
+    "nama": "Kertas HVS A4 80gsm Sinar Dunia",
+    "kategori": "ATK",
+    "jumlah_stok": 60,
+    "lokasi_gudang": "Gudang C - Rak 02"
+  },
+  {
+    "id": 12,
+    "nama": "Tinta Printer Epson 003 Hitam",
+    "kategori": "ATK",
+    "jumlah_stok": 18,
+    "lokasi_gudang": "Gudang C - Rak 03"
+  },
+  {
+    "id": 13,
+    "nama": "Spidol Whiteboard Snowman Hitam",
+    "kategori": "ATK",
+    "jumlah_stok": 45,
+    "lokasi_gudang": "Gudang C - Rak 03"
+  },
+  {
+    "id": 14,
+    "nama": "Kursi Kerja Ergonomis Ergotec",
+    "kategori": "Furnitur",
+    "jumlah_stok": 14,
+    "lokasi_gudang": "Gudang Utama - Lantai 2"
+  },
+  {
+    "id": 15,
+    "nama": "Meja Kerja Minimalis 120cm",
+    "kategori": "Furnitur",
+    "jumlah_stok": 7,
+    "lokasi_gudang": "Gudang Utama - Lantai 2"
+  },
+  {
+    "id": 16,
+    "nama": "Lemari Arsip Besi 4 Laci",
+    "kategori": "Furnitur",
+    "jumlah_stok": 0,
+    "lokasi_gudang": "Gudang Utama - Lantai 2"
+  },
+  {
+    "id": 17,
+    "nama": "UPS APC Back-UPS 1100VA",
+    "kategori": "Elektronik",
+    "jumlah_stok": 11,
+    "lokasi_gudang": "Gudang A - Rak 04"
+  },
+  {
+    "id": 18,
+    "nama": "Webcam Logitech C920 HD Pro",
+    "kategori": "Aksesoris Komputer",
+    "jumlah_stok": 5,
+    "lokasi_gudang": "Gudang A - Rak 04"
+  },
+  {
+    "id": 19,
+    "nama": "Proyektor Epson EB-E01 XGA",
+    "kategori": "Elektronik",
+    "jumlah_stok": 2,
+    "lokasi_gudang": "Gudang A - Rak 01"
+  },
+  {
+    "id": 20,
+    "nama": "Mesin Penghancur Kertas Secure",
+    "kategori": "Peralatan Kantor",
+    "jumlah_stok": 13,
+    "lokasi_gudang": "Gudang C - Rak 04"
+  },
+  {
+    "id": 21,
+    "nama": "SSD Eksternal Samsung T7 1TB",
+    "kategori": "Aksesoris Komputer",
+    "jumlah_stok": 19,
+    "lokasi_gudang": "Gudang A - Rak 02"
+  },
+  {
+    "id": 22,
+    "nama": "Barcode Scanner Honeywell 1D",
+    "kategori": "Peralatan Kantor",
+    "jumlah_stok": 10,
+    "lokasi_gudang": "Gudang C - Rak 04"
+  }
+]
