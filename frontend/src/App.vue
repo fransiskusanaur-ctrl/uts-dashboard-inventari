@@ -97,9 +97,12 @@ const daftarLokasiUnik = computed(() => {
   )
 })
 
-const totalUnitStok = computed(() =>
-  barangList.value.reduce((total, item) => total + Number(item.jumlah_stok || 0), 0)
-)
+const totalKategoriUnik = computed(() => {
+  const kategoriSet = new Set(
+    barangList.value.map((item) => item.kategori.trim()).filter(Boolean)
+  )
+  return kategoriSet.size
+})
 
 // --- COMPUTED: GRAFIK BATANG STOK PER KATEGORI (CSS MURNI - BONUS) ---
 const statistikKategori = computed(() => {
@@ -327,11 +330,11 @@ async function hapusBarang(item) {
           </span>
         </article>
 
-        <article class="stat-card">
-          <span class="stat-label">Jumlah Kategori</span>
-          <strong class="stat-value">{{ totalKategoriUnik }}</strong>
-          <span class="stat-hint">Kelompok klasifikasi barang</span>
-        </article>
+      <div class="stat-card">
+        <span class="stat-label">Jumlah Kategori</span>
+        <strong class="stat-value">{{ totalKategoriUnik }}</strong>
+        <span class="stat-sub">Kelompok klasifikasi barang</span>
+      </div>
 
         <article class="stat-card stat-primary">
           <span class="stat-label">Total Unit Stok</span>
